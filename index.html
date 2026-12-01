@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Birthday</title>
+</head>
+<body>
+
+    <div id="start-screen">
+  <button id="start-btn" class="start-btn">Открыть подарок </button>
+</div>
+
+        <main>
+
+<div id="page-1">
+
+    <div class="back"></div>
+
+    <div class="menu">
+
+        <div class="textbox">
+            <img src="image/textbox.png" alt="реплики">
+            <p id="typewriter-text" class="text" data-text='ахтунг ты наконец то тут. Быстрее задувай свечки'></p>
+        </div>
+
+        <div class="questionOfmenu">
+            <button id="btn-yes" class="btn-dyt"> Задуть!!!! </button>
+        </div>
+    </div>
+
+<div class="cake-group" id="cake-anim">
+
+    <div class="photo-3">
+        <img src="image/tort.png" alt="тортик">
+    </div>
+
+    <div class="photo-4">
+        <img src="image/svechka.png" alt="свечка">
+    </div>
+</div>
+
+<div class="screen-overlay"></div>
+
+    <audio id="voice-player" src="audio/494925__evretro__text-scroll-f2-2-200.wav"></audio>
+    <audio id="backg-musik" src="audio/656142__josefpres__8-bit-game-loop-008-simple-mix-1-short-120-bpm.wav"></audio>
+</div>
+
+<div id="page-2" style="display: none;">
+    <div class="bback"></div>
+ <div class="congratulation-box">
+
+    <div class="chibi-wrapper char-top anim-item">
+      <img src="image/am.png" id="char1-closed" class="sprite" alt="">
+      <img src="image/amom.png" id="char1-open" class="sprite" style="display: none;" alt="">
+    </div>
+
+    <div class="ppp anim-item">
+      <img src="image/daily.png" alt="нумы" class="letter-photo">
+    </div>
+
+    <div class="texts-container">
+      <p class="letter-text" id="congrats-text" data-text="тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления, тут текст поздравления."></p>
+
+      <p class="letter-text" id="congrats-text2" data-text=""></p>
+    </div>
+
+    <div class="chibi-wrapper char-bottom anim-item">
+      <img src="image/ar.png" id="char2-closed" class="sprite" alt="">
+      <img src="image/aror.png" id="char2-open" class="sprite" style="display: none;" alt="">
+    </div>
+
+    <img src="image/photo_2026-11-12_18-24-15.png" class="decor-item decor-1" alt="">
+    <img src="image/photo_2026-11-12_18-24-14.png" class="decor-item decor-3" alt="">
+    <img src="image/photo_2026-11-12_18-24-17.png" class="decor-item decor-4" alt="">
+
+  </div>
+</div>
+</main>
+    <script src="js/script.js"></script>
+</body>
+</html>
